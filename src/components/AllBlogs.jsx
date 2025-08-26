@@ -13,7 +13,9 @@ const AllBlogs = () => {
                 <div className={"grid grid-cols-1 gap-2 md:grid-cols-2 lg:grid-cols-3 "}>
                     {
                         blogs.map((blogs , index)=>
-                            <BlogCard key={index} blog={blogs} />
+                            <div key={index} className={"blog-card card-hover-lift"} style={{"--stagger-index": index}}>
+                                <BlogCard blog={blogs} />
+                            </div>
                         )
                     }
 

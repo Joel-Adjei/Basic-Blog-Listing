@@ -7,7 +7,7 @@ const BlogCard = ({blog , key }) => {
     const {trim} = useBlog()
 
     return (
-        <Link to={`/all-blogs/${blog.id}`} className={"bg-white rounded-xl shadow-md border border-gray-100 hover:shadow-lg "}>
+        <Link to={`/all-blogs/${blog.id}`} className={"bg-white rounded-xl shadow-md border border-gray-100 hover:shadow-lg card-hover-lift "}>
             <div key={key} className={"p-6"}>
                 <h3 className="text-2xl font-[Montserrat] font-semibold text-blue-900 mb-3 leading-7 cursor-pointer hover:text-blue-600 transition-colors">
                     {trim(blog.title, 30)}
